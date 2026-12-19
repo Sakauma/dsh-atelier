@@ -4,6 +4,8 @@
 
 **当前阶段：设计基线与离线交互原型。** 仓库里还没有可安装的 DSH 插件。原型不登录 ChatGPT，不发起模型请求，也不读取真实聊天记录。
 
+**接手开发 → [给 DSH / DeepSeek V4.1F 1214 的交接文档](docs/HANDOFF.md)**。从 Phase 0 / A0 的原生插件和三入口验收开始；文末有可直接复制的开工指令。
+
 [下载原型与文档 ZIP](https://github.com/Sakauma/dsh-atelier/archive/refs/heads/main.zip) · [原型源码](prototype/index.html) · [产品规格](docs/PRD.md) · [技术验证清单](docs/ROADMAP.md#phase-0)
 
 ![画室离线原型：按项目、评分与模型浏览插画，选择历史版本继续创作](docs/gallery.png)
