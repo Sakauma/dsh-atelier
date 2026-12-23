@@ -2,9 +2,9 @@
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 设计的个人绘图工作台。选中一张图，就能回到对应的提示词、当时的评价和前后版本，决定下一版要改什么。
 
-**当前阶段：设计基线与离线交互原型。** 仓库里还没有可安装的 DSH 插件。原型不登录 ChatGPT，不发起模型请求，也不读取真实聊天记录。
+**公开仓库：设计文档与离线原型。** 原型不登录 ChatGPT，不发起模型请求，也不读取真实聊天记录。2026-12-23 审计的本地开发版已实现部分 Host 和 Client 功能；本次仅发布审计与规划，不包含该实现或安装包。
 
-**接手开发 → [给 DSH / DeepSeek V4.1F 1214 的交接文档](docs/HANDOFF.md)**。从 Phase 0 / A0 的原生插件和三入口验收开始；文末有可直接复制的开工指令。
+**开发入口：** [独立审计报告](docs/AUDIT-2026-12-23.md) · [后续开发卡片 6–26](docs/DEVELOPMENT-CARDS.md) · [最初交接与 A0 验收](docs/HANDOFF.md)。已有本地实现请从 **Card 6：持久化与测试隔离** 开始，不要根据早期交接重复搭建。
 
 [下载原型与文档 ZIP](https://github.com/Sakauma/dsh-atelier/archive/refs/heads/main.zip) · [原型源码](prototype/index.html) · [产品规格](docs/PRD.md) · [技术验证清单](docs/ROADMAP.md#phase-0)
 
@@ -32,7 +32,7 @@
 
 反推另开一次性对话。历史导入与绑定原会话是两个操作：前者整理已有记录，后者需要核实真实对话身份。
 
-**下一步先做 [Phase 0](docs/ROADMAP.md#phase-0)。** 验证在 Windows DSH Desktop 中续用两条真实 ChatGPT 对话、选择并核对预设、取回本轮原图。GPT-6.2 Sol · Instant 与 GPT-6.3 Astra · Light 是拟验证的预设名，不代表已获支持或已在服务端生效。
+**验证边界：** [Phase 0](docs/ROADMAP.md#phase-0) 的本地探针已取得部分实机证据。GPT-6.2 Sol · Instant 与 GPT-6.3 Astra · Light 是目标预设；读到页面标签不代表已能选择并核验档位。本地任务冻结已通过主路径测试，真实发送仍待单独验收。
 
 ## 设计文档
 
